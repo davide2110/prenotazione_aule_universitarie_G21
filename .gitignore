@@ -23,3 +23,6 @@
 hs_err_pid*
 replay_pid*
 /prenotazioni_aule_G21/target/
+
+# Documentazione generata da Doxygen
+/prenotazioni_aule_G21/html/
